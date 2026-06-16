@@ -83,5 +83,5 @@ export function getGematriaValue(word: string, cipher: GematriaCipher = "standar
     return total;
 }
 
-console.log(getGematriaValue("נחשנחש"));
-console.log(getGematriaValue("נחשנחש", "standard"));
+console.log(getGematriaValue("שָׁחַר"));
+console.log(getGematriaValue("שָׁחַר", "shemi"));
